@@ -1,8 +1,6 @@
 # github-api-handler
 electerm github api server, when release, auto update electerm.html5beta.com
 
-[Electerm documentation](https://docs.electerm.org)
-
 # dev
 ```bash
 git clone git@github.com:electerm/github-api-handler.git
